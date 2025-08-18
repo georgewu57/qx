@@ -4,11 +4,16 @@
   "icons": [
     {
       "name": "wmbwc.png",
-      "url": "https://raw.githubusercontent.com/georgewu57/app-icon/main/icon/wmbwc.png"
+      "url": "https://raw.githubusercontent.com/georgewu57/qx/main/icon/wmbwc.png"
     },
     {
       "name": "openai.png",
-      "url": "https://raw.githubusercontent.com/georgewu57/app-icon/main/icon/openai.png"
+      "url": "https://raw.githubusercontent.com/georgewu57/qx/main/icon/openai.png"
+    },
+    {
+      "name": "weibo.png",
+      "url": "https://raw.githubusercontent.com/georgewu57/qx/main/icon/weibo.png"
     }
   ]
+
 }
